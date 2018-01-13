@@ -8,7 +8,7 @@ Se conoce como un **método recursivo** a aquellos métodos que se llaman a sí 
 
 En otras palabras, este concepto de la recursividad separa el problema en dos porciones más pequeñas es una forma del método “divide y vencerás”.
 
-Se pueden producir muchas llamadas recursivas más, a medida que el método divide cada nuevo subproblema. Para que la recursividad termine en un momento dado, la secuencia de problemas cada vez más pequeños debe converger en un caso base. En ese punto, el método reconoce el caso base y devuelve un resultado a la copia anterior del método. Después se origina una secuencia de retornos, hasta que la llamada al método original devuelve el resultado final al método que lo llamó.
+Se pueden producir muchas llamadas recursivas más, a medida que el método divide cada nuevo subproblema en dos piezas. Para que la recursividad termine en un momento dado, la secuencia de problemas cada vez más pequeños debe converger en un caso base. En ese punto, el método reconoce el caso base y devuelve un resultado a la copia anterior del método. Después se origina una secuencia de retornos, hasta que la llamada al método original devuelve el resultado final al método que lo llamó.
 
 Observemos un ejemplo de recursividad en java, donde se calcula el factorial del 0 al 10:
 ```java
@@ -31,9 +31,6 @@ public class CalculoFactorial {
 ```
 
 > La Recursividad permite programar algoritmos aparentemente complicados con un código simple y claro. A simple vista parece la forma más optima de dar solución a muchos problemas, pero hay que tener en cuenta que en ocasiones ralentizará el programa en exceso. Por lo que es necesario saber diferenciar cuando es útil y cuando no.
-
-
-
 
 ### Referencias
 
