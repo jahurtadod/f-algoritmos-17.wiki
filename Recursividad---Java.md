@@ -1,8 +1,6 @@
 # Recursividad
 
-Se conoce como un **método recursivo** a aquellos métodos que se llaman a sí mismos, ya sea de forma directa o indirecta.
-
-De manera directa el método se llama a sí mismo en algún momento de su ejecución, mientras que de forma indirecta este llama a otro método, que a su vez puede hacer una llamada de vuelta al método recursivo.
+Se conoce como un **método recursivo** a aquellos métodos que se llaman a sí mismos, ya sea de forma directa o indirecta. De manera directa el método se llama a sí mismo en algún momento de su ejecución, mientras que de forma indirecta este llama a otro método, que a su vez puede hacer una llamada de vuelta al método recursivo.
 
 ### Características de un método recursivo
 * El problema original se ha de poder reducir al mismo problema, pero a una versión ligeramente más sencilla o simple del mismo.
@@ -10,7 +8,7 @@ De manera directa el método se llama a sí mismo en algún momento de su ejecuc
 
 En otras palabras, este concepto de la recursividad separa el problema en dos porciones más pequeñas es una forma del método “divide y vencerás”.
 
-Se pueden producir muchas llamadas recursivas más, a medida que el método divide cada nuevo subproblema en dos piezas conceptuales. Para que la recursividad termine en un momento dado, la secuencia de problemas cada vez más pequeños debe converger en un caso base. En ese punto, el método reconoce el caso base y devuelve un resultado a la copia anterior del método. Después se origina una secuencia de retornos, hasta que la llamada al método original devuelve el resultado final al método que lo llamó.
+Se pueden producir muchas llamadas recursivas más, a medida que el método divide cada nuevo subproblema. Para que la recursividad termine en un momento dado, la secuencia de problemas cada vez más pequeños debe converger en un caso base. En ese punto, el método reconoce el caso base y devuelve un resultado a la copia anterior del método. Después se origina una secuencia de retornos, hasta que la llamada al método original devuelve el resultado final al método que lo llamó.
 
 Observemos un ejemplo de recursividad en java, donde se calcula el factorial del 0 al 10:
 ```java
